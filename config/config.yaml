@@ -1,0 +1,101 @@
+# SEM Campaign Configuration File
+# All tools used are FREE - no paid APIs required
+
+brand:
+  website: "https://example-brand.com"  # Your brand's website URL
+  name: "Your Brand Name"
+  description: "Brief description of products/services"
+
+competitor:
+  websites:  # Multiple competitors for better analysis
+    - "https://example-competitor1.com"
+    - "https://example-competitor2.com"
+    - "https://example-competitor3.com"
+
+locations:
+  # Target locations for campaigns
+  primary:
+    - "New York, NY"
+    - "Los Angeles, CA"
+    - "Chicago, IL"
+  secondary:
+    - "Houston, TX"
+    - "Phoenix, AZ"
+    - "Philadelphia, PA"
+    - "San Antonio, TX"
+    - "San Diego, CA"
+
+budgets:
+  shopping_ads: 5000  # Monthly budget in USD
+  search_ads: 8000    # Monthly budget in USD
+  pmax_ads: 7000      # Monthly budget in USD
+  daily_budget_allocation: true  # Automatically calculate daily budgets
+
+campaign_settings:
+  conversion_rate: 0.02  # Expected conversion rate (2%)
+  target_roas: 4.0       # Target Return on Ad Spend
+  min_search_volume: 500 # Minimum monthly search volume threshold
+  max_cpc_percentage: 0.25  # Max CPC as percentage of product value
+  
+keyword_settings:
+  max_keywords_per_ad_group: 20
+  include_brand_terms: true
+  include_competitor_terms: true
+  include_long_tail: true
+  keyword_match_types:
+    - exact
+    - phrase
+    - broad_match_modifier
+  negative_keywords_enabled: true
+  
+# Seed keywords for initial discovery
+seed_keywords:
+  - "primary product"
+  - "service type"
+  - "industry term"
+  - "solution keyword"
+  - "use case"
+  - "customer need"
+  - "product category"
+  - "service category"
+  - "key benefit"
+  - "main feature"
+
+scraping_settings:
+  max_pages_per_site: 50
+  timeout: 30  # seconds
+  concurrent_requests: 3
+  user_agent_rotation: true
+  respect_robots_txt: true
+  extraction_depth: 2  # How many levels deep to crawl
+
+keyword_research_sources:
+  # Free tools to scrape for keyword data
+  - google_autocomplete
+  - google_related_searches
+  - answer_the_public_free
+  - keyword_surfer_data
+  - ubersuggest_free_tier
+  - also_asked_free
+
+llm_settings:
+  # Using open-source models
+  model_type: "local"  # Options: local, huggingface
+  model_name: "bert-base-uncased"  # For keyword clustering
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  clustering_threshold: 0.7
+  min_cluster_size: 3
+
+output_settings:
+  format: "excel"  # Options: excel, csv, json, html
+  include_visualizations: true
+  output_directory: "./output"
+  timestamp_outputs: true
+  generate_report: true
+  
+advanced_settings:
+  enable_competitor_gap_analysis: true
+  enable_serp_feature_analysis: true
+  enable_seasonal_trends: true
+  enable_question_keywords: true
+  enable_commercial_intent_scoring: true

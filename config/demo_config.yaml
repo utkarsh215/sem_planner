@@ -1,0 +1,79 @@
+# Demo SEM Campaign Configuration
+brand:
+  website: "https://www.example-fitness-brand.com"
+  name: "FitLife Pro"
+  description: "Premium fitness equipment and supplements"
+
+competitor:
+  websites:
+    - "https://www.example-competitor1.com"
+    - "https://www.example-competitor2.com"
+
+locations:
+  primary:
+    - "New York, NY"
+    - "Los Angeles, CA"
+  secondary:
+    - "Chicago, IL"
+    - "Houston, TX"
+
+budgets:
+  shopping_ads: 3000
+  search_ads: 5000
+  pmax_ads: 4000
+
+campaign_settings:
+  conversion_rate: 0.02
+  target_roas: 3.5
+  min_search_volume: 100
+
+keyword_settings:
+  max_keywords_per_ad_group: 15
+  include_brand_terms: true
+  include_competitor_terms: true
+  include_long_tail: true
+
+seed_keywords:
+  - "home gym equipment"
+  - "protein powder"
+  - "workout supplements"
+  - "fitness tracker"
+  - "resistance bands"
+  - "yoga mat"
+  - "dumbbells"
+  - "treadmill"
+  - "exercise bike"
+  - "whey protein"
+
+scraping_settings:
+  max_pages_per_site: 10
+  timeout: 30
+  concurrent_requests: 2
+  user_agent_rotation: true
+  respect_robots_txt: true
+  extraction_depth: 1
+
+keyword_research_sources:
+  - google_autocomplete
+  - google_related_searches
+
+llm_settings:
+  model_type: "local"
+  model_name: "bert-base-uncased"
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  clustering_threshold: 0.7
+  min_cluster_size: 3
+
+output_settings:
+  format: "excel"
+  include_visualizations: true
+  output_directory: "./output"
+  timestamp_outputs: true
+  generate_report: true
+
+advanced_settings:
+  enable_competitor_gap_analysis: true
+  enable_serp_feature_analysis: false
+  enable_seasonal_trends: false
+  enable_question_keywords: true
+  enable_commercial_intent_scoring: true
